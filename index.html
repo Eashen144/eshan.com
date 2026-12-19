@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08090d">
+<meta name="description" content="Official portfolio of Abu Sufiyan Ishan (A S. Eshan), CEO & Founder of Bluewave Media Team — technology, cybersecurity and digital projects.">
+<title>Abu Sufiyan Ishan — Personal Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08090d;--panel:#11131b;--white:#f6f7fb;--muted:#a2a7b5;--green:#00f0a0;--cyan:#5be7ff;--line:rgba(255,255,255,.11);--display:'Space Grotesk',sans-serif;--body:'DM Sans',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:var(--body);overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}
+.noise{position:fixed;inset:0;z-index:20;pointer-events:none;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E")}
+.ambient{position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 12% 10%,rgba(0,240,160,.12),transparent 34%),radial-gradient(ellipse at 85% 65%,rgba(55,93,210,.16),transparent 38%),#08090d}
+.grid{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.18;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:58px 58px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+header{position:fixed;z-index:30;top:0;left:0;right:0;padding:20px clamp(20px,5vw,76px);display:flex;align-items:center;justify-content:space-between;background:linear-gradient(180deg,rgba(8,9,13,.9),rgba(8,9,13,.15));backdrop-filter:blur(12px)}
+.logo{font:700 18px var(--display);letter-spacing:-.06em}.logo span{color:var(--green)}nav{display:flex;align-items:center;gap:30px;color:#c6cad3;font-size:13px}nav a{transition:.25s}nav a:hover{color:var(--green)}.nav-cta{padding:10px 16px;border:1px solid rgba(0,240,160,.45);border-radius:99px;color:var(--green)}
+.menu{display:none;background:none;border:1px solid var(--line);border-radius:10px;color:white;padding:9px}
+.hero{min-height:100svh;display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:5vw;max-width:1440px;margin:auto;padding:140px clamp(22px,8vw,120px) 80px;position:relative}
+.eyebrow{display:flex;align-items:center;gap:10px;color:var(--green);font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;margin-bottom:25px}.eyebrow:before{content:"";width:28px;height:1px;background:var(--green);box-shadow:0 0 12px var(--green)}
+h1{font:700 clamp(46px,6.6vw,90px)/.99 var(--display);letter-spacing:-.075em;margin:0 0 24px;max-width:720px}h1 .outline{color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.72)}h1 .accent{color:var(--green)}
+.intro{font-size:clamp(15px,1.3vw,18px);line-height:1.8;color:var(--muted);max-width:560px;margin:0 0 32px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:11px;padding:14px 20px;border-radius:9px;font-weight:700;font-size:13px;transition:.3s}.btn-primary{background:var(--green);color:#06110d;box-shadow:0 0 25px rgba(0,240,160,.2)}.btn-primary:hover{transform:translateY(-4px);box-shadow:0 0 34px rgba(0,240,160,.38)}.btn-ghost{border:1px solid var(--line);color:#e5e7eb}.btn-ghost:hover{border-color:var(--green);color:var(--green)}
+.hero-visual{height:min(690px,75vh);min-height:480px;position:relative;display:grid;place-items:center;perspective:1000px}
+.photo-frame{width:min(100%,460px);height:100%;max-height:650px;position:relative;border-radius:230px 230px 24px 24px;overflow:hidden;border:1px solid rgba(255,255,255,.2);background:#17211d;transform:rotateY(-8deg) rotateX(2deg);box-shadow:0 35px 100px rgba(0,0,0,.55),0 0 70px rgba(0,240,160,.1);isolation:isolate}
+.photo-frame:before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.04) 35%,rgba(0,0,0,.66)),linear-gradient(90deg,rgba(0,240,160,.12),transparent 55%);mix-blend-mode:screen}
+.photo-frame img{width:100%;height:100%;object-fit:cover;object-position:center 38%;display:block;filter:saturate(.88) contrast(1.04);transform:scale(1.03);animation:photoFloat 7s ease-in-out infinite}
+.photo-reveal{position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(135deg,rgba(0,240,160,.2),rgba(91,231,255,.04));mix-blend-mode:screen;mask-image:radial-gradient(circle 0px at 50% 50%,black 0%,transparent 100%);-webkit-mask-image:radial-gradient(circle 0px at 50% 50%,black 0%,transparent 100%);transition:mask-image .08s,-webkit-mask-image .08s}
+.photo-caption{position:absolute;z-index:4;left:26px;right:26px;bottom:24px;display:flex;align-items:end;justify-content:space-between}.photo-caption small{font-size:10px;letter-spacing:.17em;color:#b8c5c1}.photo-caption strong{display:block;font:600 22px var(--display);margin-top:5px}.photo-index{font:600 11px var(--display);color:var(--green)}
+.orbit{position:absolute;border:1px solid rgba(0,240,160,.24);border-radius:50%;width:110%;height:82%;transform:rotate(-24deg);animation:orbit 18s linear infinite;pointer-events:none}.orbit:after{content:"";position:absolute;width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 20px var(--green);top:14%;left:18%}
+.float-tag{position:absolute;z-index:5;padding:13px 16px;border:1px solid rgba(255,255,255,.15);border-radius:12px;background:rgba(15,19,24,.76);backdrop-filter:blur(16px);box-shadow:0 15px 35px rgba(0,0,0,.25);font-size:11px;color:#c7d0d0;animation:tagFloat 5s ease-in-out infinite}.float-tag b{display:block;color:white;font:600 14px var(--display);margin-top:4px}.tag-one{left:-28px;top:22%}.tag-two{right:-20px;bottom:19%;animation-delay:-2.3s}
+.scroll-hint{position:absolute;bottom:35px;left:clamp(22px,8vw,120px);font-size:10px;letter-spacing:.18em;color:#7c8290;display:flex;align-items:center;gap:12px}.scroll-hint:before{content:"";height:1px;width:35px;background:var(--green)}
+section.content{padding:110px clamp(22px,8vw,120px);max-width:1440px;margin:auto}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}.kicker{color:var(--green);font-size:10px;letter-spacing:.2em;font-weight:700;text-transform:uppercase}.section-head h2{font:700 clamp(34px,4vw,54px)/1.08 var(--display);letter-spacing:-.06em;margin:12px 0 0}.section-head p{max-width:390px;color:var(--muted);font-size:14px;line-height:1.8;margin:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.glass-card{border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018));padding:28px;backdrop-filter:blur(14px)}.glass-card h3{font:600 20px var(--display);margin:0 0 12px}.glass-card p{color:var(--muted);font-size:14px;line-height:1.85;margin:0}.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}.stat{padding:18px 14px;border-radius:12px;background:rgba(0,240,160,.055);border:1px solid rgba(0,240,160,.12)}.stat b{display:block;font:700 23px var(--display);color:var(--green)}.stat span{font-size:10px;color:#a5aaaF;display:block;margin-top:5px}
+.skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.skill{padding:20px;border:1px solid var(--line);border-radius:13px;background:rgba(255,255,255,.025);transition:.3s}.skill:hover{transform:translateY(-5px);border-color:rgba(0,240,160,.35);background:rgba(0,240,160,.045)}.skill span{font-size:11px;color:#d5d9df}.skill:before{content:"✳";display:block;color:var(--green);font-size:17px;margin-bottom:14px}
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{min-height:220px;position:relative;overflow:hidden}.project:after{content:"↗";position:absolute;right:24px;top:22px;color:var(--green);font-size:22px}.project .number{font:600 11px var(--display);color:var(--green);letter-spacing:.1em}.project h3{font:600 25px var(--display);margin:40px 0 10px}.project p{max-width:480px}.project .type{display:inline-block;margin-top:20px;border:1px solid var(--line);padding:7px 10px;border-radius:99px;font-size:10px;color:#c2c8d0}
+.feature-section{background:radial-gradient(ellipse at 8% 12%,rgba(112,62,214,.14),transparent 38%),radial-gradient(ellipse at 94% 92%,rgba(24,65,150,.17),transparent 42%),#0b0a1a;border-top:1px solid rgba(255,255,255,.07);border-bottom:1px solid rgba(255,255,255,.07)}
+.feature-layout{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.feature-copy h2{font:700 clamp(36px,4.5vw,58px)/1.08 var(--display);letter-spacing:-.06em;margin:12px 0 18px}.feature-copy>p{color:#a1a1aa;line-height:1.8;font-size:15px;max-width:440px}.feature-list{display:grid;gap:12px}.feature-item{display:flex;gap:16px;padding:18px;border:1px solid rgba(255,255,255,.1);border-radius:15px;background:rgba(255,255,255,.035);transition:.35s}.feature-item:hover{transform:translateX(-8px);border-color:rgba(0,240,160,.3);background:rgba(255,255,255,.06)}.feature-icon{width:45px;height:45px;flex:0 0 45px;border-radius:12px;display:grid;place-items:center;background:rgba(0,240,160,.09);color:var(--green);font-size:19px}.feature-item h3{font:600 15px var(--display);margin:2px 0 5px}.feature-item p{font-size:12px;line-height:1.7;color:#a1a1aa;margin:0}
+.contact-box{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:clamp(28px,5vw,55px);border-radius:22px;border:1px solid rgba(0,240,160,.2);background:radial-gradient(ellipse at 0 0,rgba(0,240,160,.1),transparent 55%),rgba(255,255,255,.025)}.contact-box h2{font:700 clamp(32px,4vw,48px) var(--display);letter-spacing:-.06em;margin:10px 0}.contact-box p{color:var(--muted);font-size:14px;margin:0}
+footer{padding:30px clamp(22px,8vw,120px);border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;color:#828896;font-size:11px}footer strong{color:#dfe4e9} .socials{display:flex;gap:18px}.socials a:hover{color:var(--green)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+@keyframes photoFloat{0%,100%{transform:scale(1.03) translateY(0)}50%{transform:scale(1.06) translateY(-8px)}}@keyframes orbit{to{transform:rotate(336deg)}}@keyframes tagFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:130px;gap:35px}.hero-copy{max-width:720px}.hero-visual{height:620px;max-width:560px;width:100%;margin:auto}.scroll-hint{display:none}.feature-layout{grid-template-columns:1fr}.skill-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){header{padding:15px 18px}nav{display:none;position:absolute;top:65px;left:14px;right:14px;padding:18px;background:rgba(12,15,20,.96);border:1px solid var(--line);border-radius:15px;flex-direction:column;align-items:stretch;gap:18px}nav.open{display:flex}.menu{display:block}.hero{padding:112px 22px 65px;min-height:auto}.hero-visual{height:490px;min-height:0}.photo-frame{width:min(88%,390px);border-radius:190px 190px 20px 20px}.tag-one{left:-4px}.tag-two{right:-3px}.orbit{width:105%;height:75%}section.content{padding:78px 22px}.section-head{display:block}.section-head p{margin-top:17px}.about-grid,.project-grid{grid-template-columns:1fr}.stat-row{gap:7px}.stat{padding:13px 9px}.stat b{font-size:19px}.skill-grid{gap:9px}.skill{padding:16px}.contact-box{display:block}.contact-box .btn{margin-top:22px}footer{flex-direction:column;align-items:flex-start}.feature-layout{gap:32px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="ambient"></div><div class="grid"></div><div class="noise"></div>
+<header>
+  <a class="logo" href="#home">A<span>.</span>SESHAN</a>
+  <nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Let's Connect ↗</a></nav>
+  <button class="menu" id="menu" aria-label="Toggle menu" aria-expanded="false">☰</button>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow">Personal Portfolio / 2026</div>
+    <h1>Abu Sufiyan<br><span class="outline">Ishan</span><span class="accent">.</span></h1>
+    <p class="intro">Entrepreneur, technology enthusiast and cybersecurity-focused digital creator. I’m the CEO &amp; Founder of <strong>Bluewave Media Team (BMT)</strong>, building practical digital experiences and exploring what technology can make possible.</p>
+    <div class="hero-actions"><a class="btn btn-primary" href="#projects">Explore My Work <span>↗</span></a><a class="btn btn-ghost" href="#contact">Get In Touch</a></div>
+  </div>
+  <div class="hero-visual" id="heroVisual">
+    <div class="orbit"></div>
+    <div class="photo-frame"><img src="eshan-portrait.jpg" alt="Portrait of Abu Sufiyan Ishan"><div class="photo-reveal" id="photoReveal"></div><div class="photo-caption"><div><small>FOUNDER · CREATOR · TECHNOLOGY</small><strong>A S. Eshan</strong></div><span class="photo-index">01 / 04</span></div></div>
+    <div class="float-tag tag-one">CURRENT ROLE<b>CEO &amp; Founder · BMT</b></div>
+    <div class="float-tag tag-two">FOCUS AREAS<b>Cybersecurity / Digital</b></div>
+  </div>
+  <div class="scroll-hint">SCROLL TO DISCOVER</div>
+</section>
+<section class="content" id="about">
+  <div class="section-head reveal"><div><div class="kicker">01 / About Me</div><h2>Driven by ideas.<br>Built for what’s next.</h2></div><p>A little about my journey, the work I care about, and the direction I’m moving in.</p></div>
+  <div class="about-grid">
+    <article class="glass-card reveal"><h3>Who I Am</h3><p>I’m Abu Sufiyan Ishan, also known as A S. Eshan. I’m interested in technology, cybersecurity, digital products and building useful online platforms. Through Bluewave Media Team, I focus on turning ideas into clear, usable digital experiences.</p></article>
+    <article class="glass-card reveal"><h3>What I’m Building</h3><p>My work and experiments span web experiences, online services, community platforms and digital operations. I value thoughtful design, practical problem-solving, reliability and continuous learning.</p><div class="stat-row"><div class="stat"><b>01</b><span>Founder-led team</span></div><div class="stat"><b>Multi</b><span>Project areas</span></div><div class="stat"><b>∞</b><span>Learning mindset</span></div></div></article>
+  </div>
+</section>
+<section class="content" id="expertise">
+  <div class="section-head reveal"><div><div class="kicker">02 / Expertise & Interests</div><h2>Where I focus<br>my energy.</h2></div><p>Areas I actively explore through hands-on projects, research and continuous practice.</p></div>
+  <div class="skill-grid">
+    <div class="skill reveal"><span>Cybersecurity</span></div><div class="skill reveal"><span>Web Development</span></div><div class="skill reveal"><span>UI / UX Design</span></div><div class="skill reveal"><span>Digital Entrepreneurship</span></div><div class="skill reveal"><span>Product &amp; Project Thinking</span></div><div class="skill reveal"><span>Community Platforms</span></div><div class="skill reveal"><span>Technology Research</span></div><div class="skill reveal"><span>Digital Operations</span></div>
+  </div>
+</section>
+<section class="content" id="projects">
+  <div class="section-head reveal"><div><div class="kicker">03 / Selected Projects</div><h2>Ideas turned<br>into experiences.</h2></div><p>A selection of projects and digital initiatives I have worked on or developed as ongoing concepts.</p></div>
+  <div class="project-grid">
+    <article class="glass-card project reveal"><span class="number">PROJECT / 001</span><h3>SCG Blood Organisation</h3><p>A donor and blood-request platform concept designed to help people find blood donors and connect with a community around urgent needs.</p><span class="type">Community · Web Platform</span></article>
+    <article class="glass-card project reveal"><span class="number">PROJECT / 002</span><h3>Wanted Buy &amp; Sell</h3><p>A Telegram-based digital service project focused on streamlined order flows, product services and user-friendly operations.</p><span class="type">Telegram · Digital Services</span></article>
+    <article class="glass-card project reveal"><span class="number">PROJECT / 003</span><h3>Bluewave Media Team</h3><p>A founder-led digital team identity bringing together creative technology, online platforms and digital project work.</p><span class="type">Company · Digital Studio</span></article>
+    <article class="glass-card project reveal"><span class="number">PROJECT / 004</span><h3>Personal Digital Lab</h3><p>An evolving space for exploring web interfaces, interactive experiences, automation ideas and new technology.</p><span class="type">Experiments · Innovation</span></article>
+  </div>
+</section>
+<section class="feature-section">
+  <div class="content feature-layout">
+    <div class="feature-copy reveal"><div class="kicker">04 / My Approach</div><h2>Thoughtful by design.<br>Curious by nature.</h2><p>I believe good digital work should look clear, feel intuitive and solve a real problem. Every project is an opportunity to learn, refine and build something more useful.</p></div>
+    <div class="feature-list">
+      <article class="feature-item reveal"><div class="feature-icon">✧</div><div><h3>Purposeful Design</h3><p>Interfaces and experiences shaped around clarity, usability and detail.</p></div></article>
+      <article class="feature-item reveal"><div class="feature-icon">⌘</div><div><h3>Technology First</h3><p>Exploring modern tools and practical solutions to move ideas forward.</p></div></article>
+      <article class="feature-item reveal"><div class="feature-icon">◈</div><div><h3>Security Mindset</h3><p>Keeping privacy, reliability and responsible technology in the conversation.</p></div></article>
+      <article class="feature-item reveal"><div class="feature-icon">↗</div><div><h3>Continuous Growth</h3><p>Learning through building, testing, feedback and iteration.</p></div></article>
+    </div>
+  </div>
+</section>
+<section class="content" id="contact">
+  <div class="contact-box reveal"><div><div class="kicker">05 / Contact</div><h2>Have an idea?<br>Let’s make it real.</h2><p>For collaborations, projects and professional connections.</p></div><a class="btn btn-primary" href="https://www.linkedin.com/in/abu-sufiyan-ishan" target="_blank" rel="noopener">Start a Conversation ↗</a></div>
+</section>
+</main>
+<footer><div>© 2026 <strong>Abu Sufiyan Ishan · A S. Eshan</strong>. All rights reserved.</div><div class="socials"><a href="https://www.linkedin.com/in/abu-sufiyan-ishan" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.facebook.com/as.eshan.s" target="_blank" rel="noopener">Facebook ↗</a><a href="https://www.instagram.com/a_s.eshan" target="_blank" rel="noopener">Instagram ↗</a></div><div>Built with curiosity.</div></footer>
+<script>
+const nav=document.getElementById('nav'),menu=document.getElementById('menu');
+menu.addEventListener('click',()=>{const opened=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(opened));});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+const revealItems=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');io.unobserve(entry.target);}}),{threshold:.12});revealItems.forEach(el=>io.observe(el));}else revealItems.forEach(el=>el.classList.add('visible'));
+const visual=document.getElementById('heroVisual'),mask=document.getElementById('photoReveal');
+function setReveal(x,y){const r=visual.getBoundingClientRect(),px=((x-r.left)/r.width)*100,py=((y-r.top)/r.height)*100;const value=`radial-gradient(circle 175px at ${px}% ${py}%, rgba(0,0,0,1) 0%, rgba(0,0,0,.55) 48%, transparent 75%)`;mask.style.maskImage=value;mask.style.webkitMaskImage=value;}
+visual.addEventListener('pointermove',e=>setReveal(e.clientX,e.clientY));
+visual.addEventListener('pointerleave',()=>{mask.style.maskImage='radial-gradient(circle 0px at 50% 50%,black 0%,transparent 100%)';mask.style.webkitMaskImage=mask.style.maskImage;});
+</script>
+</body>
+</html>
