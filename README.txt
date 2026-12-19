@@ -1,0 +1,1 @@
+UPLOAD THESE TWO FILES TO THE ROOT OF YOUR EXISTING eshan.com REPOSITORY. Replace index.html when asked. Keep the image file name eshan-cutout.png. Do not upload this ZIP as a ZIP file; extract it first. The page is standalone and does not need React, npm, Vite, src/, or build commands.
