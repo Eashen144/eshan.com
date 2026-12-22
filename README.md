@@ -1,26 +1,20 @@
-# A S. Eshan — Portfolio refresh
+# A S. Eshan — Personal Portfolio (`eshan.com`)
 
-A React + Vite + TypeScript portfolio refresh for `https://eashen144.github.io/eshan.com/`.
+A responsive, animated personal portfolio website for **Abu Sufiyan Ishan (A S. Eshan)** — entrepreneur, technology enthusiast, cybersecurity-focused digital creator, and CEO & Founder of **Bluewave Media Team (BMT)**.
 
-## Run locally
-```bash
-npm install
-npm run dev
-```
+Live site: [https://eashen144.github.io/eshan.com/](https://eashen144.github.io/eshan.com/)
 
-## Build
-```bash
-npm run build
-```
+## Highlights
 
-## Publish to the existing GitHub Pages site
-1. Download/extract this project.
-2. Put these project files in the root of the existing repository for `eshan.com` (keep the repository name `eshan.com`).
-3. Commit and push to the `main` branch.
-4. In GitHub, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
-5. The workflow in `.github/workflows/deploy.yml` builds the Vite app and deploys `dist` automatically after every push to `main`.
+- **Hero Section**: Deep crimson/black (`#080104`) theme with neon hot pink (`#ff1053`) & crimson (`#e6004c`) accents, morphing 3D red wavy sphere background video (`bg-red-ball.mp4`) with seamless procedural canvas fallback, radial vignette lighting, rotating headline keywords (`PURPOSE` / `IMPACT` / `INTENT`), and a 65-particle interactive dust canvas.
+- **Navigation & Interactions**: Sliding glowing red underline bar synced via scrollspy, full-screen blurred mobile menu drawer, top scroll-progress hairline, cursor spotlight hover glow, magnetic pill buttons, subtle desktop cursor ring, and `prefers-reduced-motion` support.
+- **Preserved Content Sections**:
+  - **01 / About Me**: Portrait showcase (`eshan-cutout.png`) with subtle 3D tilt, bio, *Who I Am*, *My Direction*, and animated metric counters.
+  - **02 / Expertise & Interests**: All 8 focus areas with Lucide icons and staggered scroll reveals.
+  - **03 / Selected Projects**: SCG Blood Organisation, Wanted Buy & Sell, Bluewave Media Team, and Interactive Web Experiences with an interactive project detail modal.
+  - **04 / My Approach**: Purposeful Design, Technology First, Security Mindset, and Continuous Growth.
+  - **05 / Contact**: Slide-in contact drawer wired to FormSubmit (`hello@eshan.com`) plus GitHub, Facebook, LinkedIn, and Instagram links.
 
-The Vite base path is already set to `/eshan.com/`, matching the current GitHub Pages project URL.
+## Deployment
 
-## Existing portfolio content preserved
-The current site's bio, founder role, expertise list, four project descriptions, approach statements, and social profile destinations are carried over. Edit `src/App.tsx` to update text and links.
+This site is standalone HTML5 (Tailwind CSS CDN v3, Google Fonts, Lucide Icons) and deploys directly via **GitHub Pages** from the `main` branch (`/ (root)`) with zero build steps required.
