@@ -9,6 +9,15 @@
     content="A S. Eshan — entrepreneur, technology enthusiast and CEO & Founder of Bluewave Media Team."
   />
   <title>A S. Eshan — Creative Technologist</title>
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Abu Sufiyan Ishan (A S. Eshan) — Founder & CEO, Bluewave Media Team" />
+  <meta property="og:description" content="Entrepreneur, technology enthusiast, and Founder & CEO of Bluewave Media Team (BMT), based in Bangladesh. Think Beyond Limits. Build With Purpose." />
+  <meta property="og:url" content="https://eashen144.github.io/eshan.com/" />
+  <meta property="og:image" content="https://eashen144.github.io/eshan.com/eshan-portrait.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Abu Sufiyan Ishan (A S. Eshan) — Creative Technologist" />
+  <meta name="twitter:description" content="Think Beyond Limits. Build With Purpose." />
+  <meta name="twitter:image" content="https://eashen144.github.io/eshan.com/eshan-portrait.jpg" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23080104' stroke='%23ffffff' stroke-width='4'/%3E%3Cpath d='M45 18H20V46H45' fill='none' stroke='%23ffffff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M20 32H38' fill='none' stroke='%23ff1053' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E" />
 
   <!-- Google Fonts: Outfit (Display) & Plus Jakarta Sans (Body) & JetBrains Mono (Indices) -->
@@ -380,32 +389,28 @@
       filter: blur(0);
     }
 
-    /* Portrait Stage (blends eshan-cutout.png seamlessly into obsidian crimson) */
+    /* Portrait Stage (showcases AI-edited obsidian-crimson studio portrait) */
     .portrait-stage {
-      background:
-        radial-gradient(ellipse 70% 62% at 50% 42%, rgba(255, 16, 83, 0.24) 0%, rgba(140, 0, 44, 0.16) 42%, rgba(12, 2, 7, 0.96) 78%),
-        linear-gradient(180deg, rgba(20, 4, 12, 0.9) 0%, rgba(8, 1, 4, 0.98) 100%);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      box-shadow: 0 30px 90px rgba(0, 0, 0, 0.65), 0 0 60px rgba(230, 0, 76, 0.10);
+      background: #080104;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 30px 90px rgba(0, 0, 0, 0.72), 0 0 60px rgba(230, 0, 76, 0.14);
       transform-style: preserve-3d;
       transition: transform 0.35s var(--ease-expo), border-color 0.4s ease, box-shadow 0.4s ease;
     }
 
     .portrait-stage:hover {
-      border-color: rgba(255, 16, 83, 0.42);
-      box-shadow: 0 34px 96px rgba(0, 0, 0, 0.72), 0 0 75px rgba(255, 16, 83, 0.2);
+      border-color: rgba(255, 16, 83, 0.48);
+      box-shadow: 0 34px 96px rgba(0, 0, 0, 0.8), 0 0 80px rgba(255, 16, 83, 0.24);
     }
 
     .portrait-img {
-      filter: contrast(1.06) brightness(0.94) saturate(0.88) drop-shadow(0 28px 46px rgba(0, 0, 0, 0.72));
-      transition: transform 0.7s var(--ease-expo), filter 0.6s ease;
-      -webkit-mask-image: linear-gradient(180deg, #000 78%, transparent 100%);
-      mask-image: linear-gradient(180deg, #000 78%, transparent 100%);
+      filter: contrast(1.03) saturate(1.02);
+      transition: transform 0.8s var(--ease-expo), filter 0.6s ease;
     }
 
     .portrait-stage:hover .portrait-img {
-      transform: scale(1.035) translateY(-4px);
-      filter: contrast(1.08) brightness(1) saturate(1) drop-shadow(0 30px 54px rgba(255, 16, 83, 0.22));
+      transform: scale(1.04);
+      filter: contrast(1.06) brightness(1.03) saturate(1.06);
     }
 
     /* Interactive Cursor Spotlight Cards & Rows */
@@ -866,31 +871,34 @@
           <span>THE PERSON BEHIND THE PIXELS</span>
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
-          <!-- Left: Portrait Card with subtle 3D tilt -->
-          <div class="lg:col-span-5 reveal" style="--delay: 0.08s">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start">
+          <!-- Left: AI-Edited Studio Portrait Card with subtle 3D tilt -->
+          <div class="lg:col-span-5 lg:sticky lg:top-28 reveal" style="--delay: 0.08s">
             <div
               id="portrait-stage"
-              class="portrait-stage spotlight relative rounded-3xl overflow-hidden aspect-[4/5] max-w-[440px] mx-auto lg:mx-0 flex items-end justify-center pt-6"
+              class="portrait-stage spotlight relative rounded-3xl overflow-hidden aspect-[3/4] max-w-[440px] mx-auto lg:mx-0"
             >
-              <!-- Subtle rotating crimson arc accent -->
-              <div class="pointer-events-none absolute top-6 right-6 flex items-center gap-2 text-[10px] font-mono tracking-[0.2em] uppercase text-white/60">
+              <img
+                src="./eshan-portrait.jpg"
+                alt="Abu Sufiyan Ishan (A S. Eshan) — Founder & CEO of Bluewave Media Team"
+                loading="lazy"
+                class="portrait-img w-full h-full object-cover object-top"
+              />
+
+              <!-- Subtle top location badge -->
+              <div class="pointer-events-none absolute top-5 left-5 z-20 inline-flex items-center gap-2 rounded-full bg-black/50 border border-white/15 backdrop-blur-md px-3.5 py-1.5 text-[10px] font-mono tracking-[0.2em] uppercase text-white/80">
                 <span class="w-2 h-2 rounded-full bg-[#ff1053] shadow-[0_0_10px_#ff1053] animate-pulse"></span>
                 BANGLADESH
               </div>
 
-              <img
-                src="./eshan-cutout.png"
-                alt="Abu Sufiyan Ishan — A S. Eshan portrait"
-                loading="lazy"
-                class="portrait-img relative z-10 w-[88%] h-[92%] object-contain object-bottom"
-              />
+              <!-- Smooth bottom gradient mask for clean caption readability -->
+              <div class="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#080104] via-[#080104]/70 to-transparent z-10"></div>
 
               <!-- Bottom glass caption bar -->
-              <div class="absolute z-20 inset-x-4 bottom-4 rounded-2xl bg-black/55 border border-white/15 backdrop-blur-md px-5 py-3.5 flex items-center justify-between gap-3">
+              <div class="absolute z-20 inset-x-4 bottom-4 rounded-2xl bg-black/60 border border-white/15 backdrop-blur-md px-5 py-3.5 flex items-center justify-between gap-3">
                 <div>
                   <p class="font-display text-sm font-bold tracking-[0.14em] uppercase text-white">ABU SUFIYAN ISHAN</p>
-                  <p class="text-[11px] font-mono tracking-[0.14em] uppercase text-[#ff5e8a]">CEO &amp; FOUNDER &middot; BMT</p>
+                  <p class="text-[11px] font-mono tracking-[0.14em] uppercase text-[#ff5e8a]">FOUNDER &amp; CEO &middot; BMT</p>
                 </div>
                 <span class="w-9 h-9 rounded-full border border-[#ff1053]/50 bg-[#ff1053]/15 flex items-center justify-center shrink-0">
                   <i data-lucide="shield-check" class="w-4 h-4 text-[#ff1053]"></i>
@@ -899,41 +907,90 @@
             </div>
           </div>
 
-          <!-- Right: About Copy -->
-          <div class="lg:col-span-7">
-            <h2 class="reveal font-display text-4xl sm:text-6xl xl:text-7xl font-black uppercase leading-[0.96] tracking-[-0.03em] text-white mb-8" style="--delay: 0.1s">
-              DRIVEN BY <span class="text-[#ff1053]">IDEAS.</span><br />
-              BUILT FOR WHAT'S NEXT.
-            </h2>
+          <!-- Right: About Me Content -->
+          <div class="lg:col-span-7 space-y-8">
+            <div class="reveal" style="--delay: 0.1s">
+              <p class="font-mono text-xs font-medium tracking-[0.24em] uppercase text-[#ff1053] mb-3">
+                ABU SUFIYAN ISHAN (A S. ESHAN)
+              </p>
+              <h2 class="font-display text-4xl sm:text-6xl xl:text-[68px] font-black uppercase leading-[0.95] tracking-[-0.03em] text-white">
+                THINK BEYOND <span class="text-[#ff1053]">LIMITS.</span><br />
+                BUILD WITH PURPOSE.
+              </h2>
+            </div>
 
-            <p class="reveal text-lg sm:text-xl leading-relaxed text-white/90 font-medium max-w-2xl mb-10" style="--delay: 0.18s">
-              I'm Abu Sufiyan Ishan, also known as A S. Eshan. I’m interested in technology, cybersecurity, digital products and building useful online platforms.
-            </p>
+            <div class="reveal space-y-4 text-base sm:text-lg leading-[1.75] text-white/80 max-w-2xl" style="--delay: 0.16s">
+              <p class="text-white/95 font-medium">
+                I'm an entrepreneur, technology enthusiast, and the Founder &amp; CEO of <span class="text-white font-semibold">Bluewave Media Team (BMT)</span>, based in Bangladesh.
+              </p>
+              <p>
+                My journey is driven by curiosity, creativity, and a passion for technology. I enjoy exploring cybersecurity, web development, digital innovation, and building practical solutions that create meaningful value.
+              </p>
+            </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-10">
-              <div class="reveal spotlight rounded-2xl border border-white/10 bg-white/[0.025] p-6" style="--delay: 0.24s">
+            <!-- My Journey & My Vision Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div class="reveal spotlight rounded-2xl border border-white/10 bg-white/[0.025] p-6" style="--delay: 0.22s">
                 <h3 class="font-mono text-[11px] font-semibold tracking-[0.22em] uppercase text-[#ff1053] mb-3 flex items-center gap-2">
                   <span class="w-4 h-[1.5px] bg-[#ff1053]"></span>
-                  WHO I AM
+                  MY JOURNEY
                 </h3>
-                <p class="text-sm leading-relaxed text-white/70">
-                  As CEO &amp; Founder of Bluewave Media Team (BMT), I focus on digital experiences and practical online solutions. I value thoughtful design, reliability, problem-solving and continuous learning.
+                <p class="text-sm leading-relaxed text-white/75">
+                  I believe that every great achievement begins with an idea. Through my projects and entrepreneurial journey, I continuously explore new opportunities, develop my skills, and turn creative ideas into real-world digital experiences.
                 </p>
               </div>
 
-              <div class="reveal spotlight rounded-2xl border border-white/10 bg-white/[0.025] p-6" style="--delay: 0.3s">
+              <div class="reveal spotlight rounded-2xl border border-white/10 bg-white/[0.025] p-6" style="--delay: 0.28s">
                 <h3 class="font-mono text-[11px] font-semibold tracking-[0.22em] uppercase text-[#ff1053] mb-3 flex items-center gap-2">
                   <span class="w-4 h-[1.5px] bg-[#ff1053]"></span>
-                  MY DIRECTION
+                  MY VISION
                 </h3>
-                <p class="text-sm leading-relaxed text-white/70">
-                  My interests include cybersecurity, web experiences, digital services, community platforms and product development. I enjoy learning by building and improving real projects.
+                <p class="text-sm leading-relaxed text-white/75">
+                  My vision is to grow beyond boundaries, work on international opportunities, collaborate with talented people, and contribute to the future of technology.
                 </p>
               </div>
             </div>
 
+            <!-- What I Do List -->
+            <div class="reveal spotlight rounded-2xl border border-white/10 bg-white/[0.025] p-6 sm:p-7" style="--delay: 0.32s">
+              <h3 class="font-mono text-[11px] font-semibold tracking-[0.22em] uppercase text-[#ff1053] mb-5 flex items-center gap-2">
+                <span class="w-4 h-[1.5px] bg-[#ff1053]"></span>
+                WHAT I DO
+              </h3>
+              <ul class="space-y-3.5 text-sm sm:text-[15px] text-white/80">
+                <li class="flex items-start gap-3 group transition-transform duration-300 hover:translate-x-1">
+                  <i data-lucide="arrow-up-right" class="w-4 h-4 text-[#ff1053] mt-1 shrink-0"></i>
+                  <span>Lead and develop digital initiatives through Bluewave Media Team.</span>
+                </li>
+                <li class="flex items-start gap-3 group transition-transform duration-300 hover:translate-x-1">
+                  <i data-lucide="arrow-up-right" class="w-4 h-4 text-[#ff1053] mt-1 shrink-0"></i>
+                  <span>Explore cybersecurity and responsible technology.</span>
+                </li>
+                <li class="flex items-start gap-3 group transition-transform duration-300 hover:translate-x-1">
+                  <i data-lucide="arrow-up-right" class="w-4 h-4 text-[#ff1053] mt-1 shrink-0"></i>
+                  <span>Build modern websites and digital platforms.</span>
+                </li>
+                <li class="flex items-start gap-3 group transition-transform duration-300 hover:translate-x-1">
+                  <i data-lucide="arrow-up-right" class="w-4 h-4 text-[#ff1053] mt-1 shrink-0"></i>
+                  <span>Work on creative digital products and online services.</span>
+                </li>
+                <li class="flex items-start gap-3 group transition-transform duration-300 hover:translate-x-1">
+                  <i data-lucide="arrow-up-right" class="w-4 h-4 text-[#ff1053] mt-1 shrink-0"></i>
+                  <span>Explore entrepreneurship and innovative business opportunities.</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Signature Tagline Strip -->
+            <div class="reveal rounded-2xl border border-[#ff1053]/30 bg-gradient-to-r from-[#ff1053]/12 via-[#e6004c]/5 to-transparent px-6 py-4 flex flex-wrap items-center justify-between gap-3" style="--delay: 0.36s">
+              <p class="font-display text-base sm:text-lg font-bold tracking-[0.04em] text-white">
+                Think Beyond Limits. <span class="text-[#ff1053]">Build With Purpose.</span>
+              </p>
+              <span class="font-mono text-[10px] tracking-[0.22em] uppercase text-white/50">&mdash; A S. ESHAN</span>
+            </div>
+
             <!-- Subtle Metrics Bar -->
-            <div class="reveal grid grid-cols-3 gap-4 border-t border-white/12 pt-7" style="--delay: 0.36s">
+            <div class="reveal grid grid-cols-3 gap-4 border-t border-white/12 pt-7" style="--delay: 0.4s">
               <div>
                 <p class="font-display text-3xl sm:text-4xl font-black text-white tabular-nums" data-count="8">0</p>
                 <p class="font-mono text-[10px] tracking-[0.18em] uppercase text-white/50 mt-1">Focus Areas</p>

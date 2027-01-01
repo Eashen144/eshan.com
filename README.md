@@ -9,7 +9,7 @@ Live site: [https://eashen144.github.io/eshan.com/](https://eashen144.github.io/
 - **Hero Section**: Deep crimson/black (`#080104`) theme with neon hot pink (`#ff1053`) & crimson (`#e6004c`) accents, morphing 3D red wavy sphere background video (`bg-red-ball.mp4`) with seamless procedural canvas fallback, radial vignette lighting, rotating headline keywords (`PURPOSE` / `IMPACT` / `INTENT`), and a 65-particle interactive dust canvas.
 - **Navigation & Interactions**: Sliding glowing red underline bar synced via scrollspy, full-screen blurred mobile menu drawer, top scroll-progress hairline, cursor spotlight hover glow, magnetic pill buttons, subtle desktop cursor ring, and `prefers-reduced-motion` support.
 - **Preserved Content Sections**:
-  - **01 / About Me**: Portrait showcase (`eshan-cutout.png`) with subtle 3D tilt, bio, *Who I Am*, *My Direction*, and animated metric counters.
+  - **01 / About Me**: AI-edited obsidian-crimson studio portrait (`eshan-portrait.jpg`) with subtle 3D tilt, bio, *My Journey*, *My Vision*, *What I Do*, *"Think Beyond Limits. Build With Purpose."*, and animated metric counters.
   - **02 / Expertise & Interests**: All 8 focus areas with Lucide icons and staggered scroll reveals.
   - **03 / Selected Projects**: SCG Blood Organisation, Wanted Buy & Sell, Bluewave Media Team, and Interactive Web Experiences with an interactive project detail modal.
   - **04 / My Approach**: Purposeful Design, Technology First, Security Mindset, and Continuous Growth.
