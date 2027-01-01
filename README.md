@@ -13,7 +13,7 @@ Live site: [https://eashen144.github.io/eshan.com/](https://eashen144.github.io/
   - **02 / Expertise & Interests**: All 8 focus areas with Lucide icons and staggered scroll reveals.
   - **03 / Selected Projects**: SCG Blood Organisation, Wanted Buy & Sell, Bluewave Media Team, and Interactive Web Experiences with an interactive project detail modal.
   - **04 / My Approach**: Purposeful Design, Technology First, Security Mindset, and Continuous Growth.
-  - **05 / Contact**: Slide-in contact drawer wired to FormSubmit (`hello@eshan.com`) plus GitHub, Facebook, LinkedIn, and Instagram links.
+  - **05 / Contact**: Slide-in contact drawer wired to Formspree (AJAX) with honeypot spam protection, plus Facebook (NEEL ESHAN & A S. Eshan), Instagram, and LinkedIn links.
 
 ## Deployment
 

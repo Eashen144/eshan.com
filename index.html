@@ -1359,13 +1359,13 @@
         LET'S CONNECT
       </button>
       <p class="text-center font-mono text-[10px] tracking-[0.2em] uppercase text-white/45">
-        hello@eshan.com
+        BLUEWAVE MEDIA TEAM &middot; BANGLADESH
       </p>
     </div>
   </div>
 
   <!-- =========================================================
-       CONTACT SLIDE-IN DRAWER (WIRED TO FORMSUBMIT)
+       CONTACT SLIDE-IN DRAWER (WIRED TO FORMSPREE)
        ========================================================= -->
   <div id="drawer-backdrop" class="drawer-backdrop fixed inset-0 z-50" aria-hidden="true"></div>
   <aside
@@ -1396,9 +1396,9 @@
         Tell me about your idea, collaboration or project.
       </p>
 
-      <form action="https://formsubmit.co/hello@eshan.com" method="POST" class="space-y-5">
-        <input type="hidden" name="_subject" value="Portfolio enquiry" />
-        <input type="hidden" name="_captcha" value="false" />
+      <form id="contact-form" action="https://formspree.io/f/xpprnnkv" method="POST" class="space-y-5">
+        <input type="hidden" name="_subject" value="Portfolio enquiry — eshan.com" />
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true" />
 
         <div>
           <label for="c-name" class="block font-mono text-[10px] tracking-[0.22em] uppercase text-white/55 mb-2">YOUR NAME</label>
@@ -1437,12 +1437,20 @@
         </div>
 
         <button
+          id="contact-submit-btn"
           type="submit"
-          class="glass-pill glass-pill-primary w-full rounded-full py-4 text-xs font-semibold tracking-[0.2em] uppercase text-white gap-2.5"
+          class="glass-pill glass-pill-primary w-full rounded-full py-4 text-xs font-semibold tracking-[0.2em] uppercase text-white gap-2.5 disabled:opacity-60 disabled:cursor-not-allowed"
         >
-          <span>SEND MESSAGE</span>
+          <span id="contact-submit-label">SEND MESSAGE</span>
           <i data-lucide="arrow-up-right" class="w-4 h-4 text-[#ff1053]"></i>
         </button>
+
+        <p
+          id="contact-form-status"
+          role="status"
+          aria-live="polite"
+          class="hidden rounded-xl border px-4 py-3 text-xs leading-relaxed"
+        ></p>
       </form>
     </div>
 
@@ -2140,6 +2148,71 @@
         if (contactDrawer.classList.contains('is-open')) closeContactDrawer();
         if (projectModal.classList.contains('is-open')) closeProjectModal();
       });
+
+      /* -------------------------------------------------------
+       * 11. AJAX FORMSPREE CONTACT SUBMISSION
+       * ------------------------------------------------------- */
+      const contactForm = document.getElementById('contact-form');
+      const contactSubmitBtn = document.getElementById('contact-submit-btn');
+      const contactSubmitLabel = document.getElementById('contact-submit-label');
+      const contactStatus = document.getElementById('contact-form-status');
+
+      function showContactStatus(message, isError = false) {
+        contactStatus.textContent = message;
+        contactStatus.classList.remove(
+          'hidden',
+          'border-emerald-400/40',
+          'bg-emerald-500/10',
+          'text-emerald-200',
+          'border-[#ff1053]/50',
+          'bg-[#ff1053]/10',
+          'text-[#ff99b6]'
+        );
+        if (isError) {
+          contactStatus.classList.add('border-[#ff1053]/50', 'bg-[#ff1053]/10', 'text-[#ff99b6]');
+        } else {
+          contactStatus.classList.add('border-emerald-400/40', 'bg-emerald-500/10', 'text-emerald-200');
+        }
+      }
+
+      if (contactForm) {
+        contactForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          contactSubmitBtn.disabled = true;
+          contactSubmitLabel.textContent = 'SENDING...';
+          contactStatus.classList.add('hidden');
+
+          try {
+            const response = await fetch(contactForm.action, {
+              method: contactForm.method,
+              body: new FormData(contactForm),
+              headers: { Accept: 'application/json' },
+            });
+
+            if (response.ok) {
+              contactForm.reset();
+              showContactStatus("Message sent! Thanks for reaching out — I'll get back to you soon.");
+              contactSubmitLabel.textContent = 'MESSAGE SENT ✓';
+              setTimeout(() => {
+                contactSubmitLabel.textContent = 'SEND MESSAGE';
+              }, 3000);
+            } else {
+              const data = await response.json().catch(() => null);
+              const msg =
+                data && Array.isArray(data.errors) && data.errors.length
+                  ? data.errors.map((err) => err.message).join(', ')
+                  : 'Oops — something went wrong sending your message. Please try again.';
+              showContactStatus(msg, true);
+              contactSubmitLabel.textContent = 'SEND MESSAGE';
+            }
+          } catch {
+            showContactStatus('Network error — please check your connection and try again.', true);
+            contactSubmitLabel.textContent = 'SEND MESSAGE';
+          } finally {
+            contactSubmitBtn.disabled = false;
+          }
+        });
+      }
     });
   </script>
 </body>
